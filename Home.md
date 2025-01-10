@@ -1,4 +1,13 @@
 Welcome to the Status wiki!
+
+
+
+Brian has shared the change control DM.
+Did Analysis and did code changes with in short time and pushed to Review  .
+ Collaborated with Ruchi on defect fix and deployed the defect fix along with change control changes .
+Successfully Swetha tested until prod region . 
+Successfully pushed to prod within due date . 
+
 Here’s an improved version of your status update, reworded for clarity and flow:
 
 	•	Approval Received: Obtained Wendy’s approval to proceed with deploying to the Test environment.
